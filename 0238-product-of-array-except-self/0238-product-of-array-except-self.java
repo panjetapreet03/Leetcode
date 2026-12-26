@@ -2,10 +2,9 @@ class Solution {
     public int[] productExceptSelf(int[] nums) {
         int n = nums.length;
 
+        int[] ans = new int[n];
         int[] prefix = new int[n];
         int[] suffix = new int[n];
-        int[] ans = new int[n];
-
 
         prefix[0] = 1;
 
