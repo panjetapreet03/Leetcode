@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0169-majority-element](https://github.com/panjetapreet03/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/panjetapreet03/Leetcode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/panjetapreet03/Leetcode/tree/master/0238-product-of-array-except-self) |
+| [0283-move-zeroes](https://github.com/panjetapreet03/Leetcode/tree/master/0283-move-zeroes) |
 | [0704-binary-search](https://github.com/panjetapreet03/Leetcode/tree/master/0704-binary-search) |
 | [3875-construct-uniform-parity-array-i](https://github.com/panjetapreet03/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 ## Hash Table
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0026-remove-duplicates-from-sorted-array](https://github.com/panjetapreet03/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/panjetapreet03/Leetcode/tree/master/0027-remove-element) |
 | [0125-valid-palindrome](https://github.com/panjetapreet03/Leetcode/tree/master/0125-valid-palindrome) |
+| [0283-move-zeroes](https://github.com/panjetapreet03/Leetcode/tree/master/0283-move-zeroes) |
 ## Dynamic Programming
 |  |
 | ------- |
