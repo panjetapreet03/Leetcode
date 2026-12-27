@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0014-longest-common-prefix](https://github.com/panjetapreet03/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/panjetapreet03/Leetcode/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/panjetapreet03/Leetcode/tree/master/0125-valid-palindrome) |
+| [3894-traffic-signal-color](https://github.com/panjetapreet03/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0189-rotate-array](https://github.com/panjetapreet03/Leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/panjetapreet03/Leetcode/tree/master/0268-missing-number) |
 | [3875-construct-uniform-parity-array-i](https://github.com/panjetapreet03/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/panjetapreet03/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Bubble Sort
 |  |
 | ------- |
@@ -115,4 +117,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/panjetapreet03/Leetcode/tree/master/0268-missing-number) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/panjetapreet03/Leetcode/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
