@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0075-sort-colors](https://github.com/panjetapreet03/Leetcode/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/panjetapreet03/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/panjetapreet03/Leetcode/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/panjetapreet03/Leetcode/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/panjetapreet03/Leetcode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/panjetapreet03/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/panjetapreet03/Leetcode/tree/master/0283-move-zeroes) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0027-remove-element](https://github.com/panjetapreet03/Leetcode/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/panjetapreet03/Leetcode/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/panjetapreet03/Leetcode/tree/master/0125-valid-palindrome) |
+| [0189-rotate-array](https://github.com/panjetapreet03/Leetcode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/panjetapreet03/Leetcode/tree/master/0283-move-zeroes) |
 ## Dynamic Programming
 |  |
@@ -94,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Math
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/panjetapreet03/Leetcode/tree/master/0189-rotate-array) |
 | [3875-construct-uniform-parity-array-i](https://github.com/panjetapreet03/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 ## Bubble Sort
 |  |
