@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0189-rotate-array](https://github.com/panjetapreet03/Leetcode/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/panjetapreet03/Leetcode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/panjetapreet03/Leetcode/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/panjetapreet03/Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/panjetapreet03/Leetcode/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/panjetapreet03/Leetcode/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/panjetapreet03/Leetcode/tree/master/0704-binary-search) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0001-two-sum](https://github.com/panjetapreet03/Leetcode/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/panjetapreet03/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/panjetapreet03/Leetcode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/panjetapreet03/Leetcode/tree/master/0268-missing-number) |
 ## String
 |  |
 | ------- |
@@ -68,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0075-sort-colors](https://github.com/panjetapreet03/Leetcode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/panjetapreet03/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/panjetapreet03/Leetcode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/panjetapreet03/Leetcode/tree/master/0268-missing-number) |
 ## Counting
 |  |
 | ------- |
@@ -96,14 +99,20 @@ A collection of LeetCode questions to ace the coding interview!
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/panjetapreet03/Leetcode/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/panjetapreet03/Leetcode/tree/master/0704-binary-search) |
 ## Math
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/panjetapreet03/Leetcode/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/panjetapreet03/Leetcode/tree/master/0268-missing-number) |
 | [3875-construct-uniform-parity-array-i](https://github.com/panjetapreet03/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 ## Bubble Sort
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/panjetapreet03/Leetcode/tree/master/0075-sort-colors) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/panjetapreet03/Leetcode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
