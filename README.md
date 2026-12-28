@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0015-3sum](https://github.com/panjetapreet03/Leetcode/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/panjetapreet03/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/panjetapreet03/Leetcode/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/panjetapreet03/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/panjetapreet03/Leetcode/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/panjetapreet03/Leetcode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/panjetapreet03/Leetcode/tree/master/0057-insert-interval) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0015-3sum](https://github.com/panjetapreet03/Leetcode/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/panjetapreet03/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/panjetapreet03/Leetcode/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/panjetapreet03/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/panjetapreet03/Leetcode/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/panjetapreet03/Leetcode/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/panjetapreet03/Leetcode/tree/master/0189-rotate-array) |
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/panjetapreet03/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/panjetapreet03/Leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/panjetapreet03/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Divide and Conquer
@@ -95,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/panjetapreet03/Leetcode/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/panjetapreet03/Leetcode/tree/master/0042-trapping-rain-water) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -127,4 +131,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/panjetapreet03/Leetcode/tree/master/0128-longest-consecutive-sequence) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/panjetapreet03/Leetcode/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
