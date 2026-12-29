@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0020-valid-parentheses](https://github.com/panjetapreet03/Leetcode/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/panjetapreet03/Leetcode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/panjetapreet03/Leetcode/tree/master/0242-valid-anagram) |
+| [0796-rotate-string](https://github.com/panjetapreet03/Leetcode/tree/master/0796-rotate-string) |
 | [3894-traffic-signal-color](https://github.com/panjetapreet03/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
@@ -138,4 +139,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/panjetapreet03/Leetcode/tree/master/0042-trapping-rain-water) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/panjetapreet03/Leetcode/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
