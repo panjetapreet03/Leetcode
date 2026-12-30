@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/panjetapreet03/Leetcode/tree/master/0002-add-two-numbers) |
 | [0189-rotate-array](https://github.com/panjetapreet03/Leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/panjetapreet03/Leetcode/tree/master/0268-missing-number) |
 | [3875-construct-uniform-parity-array-i](https://github.com/panjetapreet03/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/panjetapreet03/Leetcode/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/panjetapreet03/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/panjetapreet03/Leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/panjetapreet03/Leetcode/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
@@ -177,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/panjetapreet03/Leetcode/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/panjetapreet03/Leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/panjetapreet03/Leetcode/tree/master/0206-reverse-linked-list) |
 ## Floyd's Cycle Finding Algorithm
