@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0283-move-zeroes](https://github.com/panjetapreet03/Leetcode/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/panjetapreet03/Leetcode/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/panjetapreet03/Leetcode/tree/master/0704-binary-search) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/panjetapreet03/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3875-construct-uniform-parity-array-i](https://github.com/panjetapreet03/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 ## Hash Table
 |  |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0217-contains-duplicate](https://github.com/panjetapreet03/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/panjetapreet03/Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/panjetapreet03/Leetcode/tree/master/0268-missing-number) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/panjetapreet03/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## String
 |  |
 | ------- |
@@ -48,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0242-valid-anagram](https://github.com/panjetapreet03/Leetcode/tree/master/0242-valid-anagram) |
 | [0392-is-subsequence](https://github.com/panjetapreet03/Leetcode/tree/master/0392-is-subsequence) |
 | [0796-rotate-string](https://github.com/panjetapreet03/Leetcode/tree/master/0796-rotate-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/panjetapreet03/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/panjetapreet03/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
@@ -98,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/panjetapreet03/Leetcode/tree/master/0169-majority-element) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/panjetapreet03/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
