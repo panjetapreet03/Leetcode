@@ -35,6 +35,7 @@ class Solution {
         while(secondHalf != null){
             if(head.val != secondHalf.val){
                 palindrome = false;
+                break;
             }
             head = head.next;
             secondHalf = secondHalf.next;
