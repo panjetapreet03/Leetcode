@@ -32,7 +32,7 @@ class Solution {
         secondHalf = reverse(secondHalf);
         boolean palindrome = true;
 
-        while(head != null && secondHalf != null){
+        while(secondHalf != null){
             if(head.val != secondHalf.val){
                 palindrome = false;
             }
