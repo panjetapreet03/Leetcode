@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0283-move-zeroes](https://github.com/panjetapreet03/Leetcode/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/panjetapreet03/Leetcode/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/panjetapreet03/Leetcode/tree/master/0704-binary-search) |
+| [0739-daily-temperatures](https://github.com/panjetapreet03/Leetcode/tree/master/0739-daily-temperatures) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/panjetapreet03/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3875-construct-uniform-parity-array-i](https://github.com/panjetapreet03/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 ## Hash Table
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0143-reorder-list](https://github.com/panjetapreet03/Leetcode/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/panjetapreet03/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0234-palindrome-linked-list](https://github.com/panjetapreet03/Leetcode/tree/master/0234-palindrome-linked-list) |
+| [0739-daily-temperatures](https://github.com/panjetapreet03/Leetcode/tree/master/0739-daily-temperatures) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/panjetapreet03/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Bracket Sequences
 |  |
@@ -166,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/panjetapreet03/Leetcode/tree/master/0042-trapping-rain-water) |
+| [0739-daily-temperatures](https://github.com/panjetapreet03/Leetcode/tree/master/0739-daily-temperatures) |
 ## String Matching
 |  |
 | ------- |
