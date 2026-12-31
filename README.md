@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0242-valid-anagram](https://github.com/panjetapreet03/Leetcode/tree/master/0242-valid-anagram) |
 | [0392-is-subsequence](https://github.com/panjetapreet03/Leetcode/tree/master/0392-is-subsequence) |
 | [0796-rotate-string](https://github.com/panjetapreet03/Leetcode/tree/master/0796-rotate-string) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/panjetapreet03/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/panjetapreet03/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/panjetapreet03/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Trie
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0042-trapping-rain-water](https://github.com/panjetapreet03/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/panjetapreet03/Leetcode/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/panjetapreet03/Leetcode/tree/master/0234-palindrome-linked-list) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/panjetapreet03/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Bracket Sequences
 |  |
 | ------- |
