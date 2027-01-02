@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0796-rotate-string](https://github.com/panjetapreet03/Leetcode/tree/master/0796-rotate-string) |
 | [0844-backspace-string-compare](https://github.com/panjetapreet03/Leetcode/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/panjetapreet03/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1544-make-the-string-great](https://github.com/panjetapreet03/Leetcode/tree/master/1544-make-the-string-great) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/panjetapreet03/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/panjetapreet03/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Trie
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0739-daily-temperatures](https://github.com/panjetapreet03/Leetcode/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/panjetapreet03/Leetcode/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/panjetapreet03/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1544-make-the-string-great](https://github.com/panjetapreet03/Leetcode/tree/master/1544-make-the-string-great) |
 ## Bracket Sequences
 |  |
 | ------- |
