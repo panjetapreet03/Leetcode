@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0242-valid-anagram](https://github.com/panjetapreet03/Leetcode/tree/master/0242-valid-anagram) |
 | [0392-is-subsequence](https://github.com/panjetapreet03/Leetcode/tree/master/0392-is-subsequence) |
 | [0796-rotate-string](https://github.com/panjetapreet03/Leetcode/tree/master/0796-rotate-string) |
+| [0844-backspace-string-compare](https://github.com/panjetapreet03/Leetcode/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/panjetapreet03/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/panjetapreet03/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/panjetapreet03/Leetcode/tree/master/3894-traffic-signal-color) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0234-palindrome-linked-list](https://github.com/panjetapreet03/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/panjetapreet03/Leetcode/tree/master/0283-move-zeroes) |
 | [0392-is-subsequence](https://github.com/panjetapreet03/Leetcode/tree/master/0392-is-subsequence) |
+| [0844-backspace-string-compare](https://github.com/panjetapreet03/Leetcode/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/panjetapreet03/Leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/panjetapreet03/Leetcode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Dynamic Programming
@@ -130,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0150-evaluate-reverse-polish-notation](https://github.com/panjetapreet03/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0234-palindrome-linked-list](https://github.com/panjetapreet03/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0739-daily-temperatures](https://github.com/panjetapreet03/Leetcode/tree/master/0739-daily-temperatures) |
+| [0844-backspace-string-compare](https://github.com/panjetapreet03/Leetcode/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/panjetapreet03/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Bracket Sequences
 |  |
@@ -161,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Simulation
 |  |
 | ------- |
+| [0844-backspace-string-compare](https://github.com/panjetapreet03/Leetcode/tree/master/0844-backspace-string-compare) |
 | [3894-traffic-signal-color](https://github.com/panjetapreet03/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Union-Find
 |  |
